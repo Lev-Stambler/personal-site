@@ -9,20 +9,15 @@
 
 <section style="max-width: 64rem; margin: 0 auto;">
 	<div class="left">
-		<h1 style="text-align: left;">Hello!</h1>
+		<h1 style="text-align: left;">Hi, I'm Lev.</h1>
 		<p>
-			I'm Lev, a PhD student at UMD with a background in
-			<span class="highlight">AI</span> and <span class="highlight">quantum cryptography</span>, with over 4 years
-			of consulting on AI systems and cryptography.
+			I run <a href="https://tearlabs.ai">Tear Labs</a>. My PhD at UMD is on pause,
+			and before all this I spent a few years consulting.
 		</p>
-		<p style="margin-top: 1rem;">My work spans:</p>
-		<ul>
-			<li><strong>Model Quantization Research</strong> — Making models more efficient and deployable</li>
-			<li><strong>AI Safety & Interpretability</strong> — Understanding what neural networks actually learn</li>
-			<li><strong>Deep Tech Consulting</strong> — Turning research into production-grade engineering</li>
-			<li><strong>Quantum Cryptography</strong> — Security under realistic adversary models</li>
-			<li>I like tea *</li>
-		</ul>
+		<p style="margin-top: 1rem;">
+			I like <span class="highlight">AI</span>, <span class="highlight">CS theory</span> (cryptography, quantum info theory, etc.),
+			engineering, math, and tea *
+		</p>
 	</div>
 	<div class="right">
 		<a
@@ -63,6 +58,6 @@
 	}
 	.left ul li {
 		padding: 0.2rem 0;
-		list-style: katakana;
+		list-style: hebrew;
 	}
 </style>

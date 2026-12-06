@@ -4,34 +4,22 @@
 </svelte:head>
 
 <div class="text-column">
-	<h1>About Me</h1>
+	<h1>About</h1>
 
 	<section class="about-section">
 		<p>
-			I'm a PhD student at the University of Maryland working on problems at the intersection of AI and quantum computing.
-			My research combines theoretical rigor with practical applicability.
+			I run <a href="https://tearlabs.ai">Tear Labs</a>. My PhD at UMD, somewhere between AI and quantum computing, is on pause.
 		</p>
 		<p>
-			Before grad school, I consulted for various Web3 and crypto startups on zero-knowledge proofs and secure protocols,
-			and did an internship at the Ethereum Foundation working on cryptographic research.
+			Before that I did quantum crypto research at <a href="https://neverlocal.com/">NeverLocal</a>, consulted for crypto and AI startups, and interned at the Ethereum Foundation, Google, and a few startups.
 		</p>
 	</section>
 
 	<section class="about-section">
-		<h2>Research Philosophy</h2>
-		<p>
-			I believe the most interesting problems live at boundaries — between theory and practice, between disciplines,
-			between what we can prove and what we can only conjecture.
-			My work on transformer interpretability is as much about building better AI as it is about understanding computation itself.
-		</p>
-	</section>
-
-	<section class="about-section">
-		<h2>Beyond Research</h2>
 		<ul>
-			<li>I prefer tea to coffee (send conference tea break invites)</li>
-			<li>I enjoy building visualizations of mathematical concepts</li>
-			<li>I believe in the power of clear writing and accessible explanations</li>
+			<li>Tea over coffee. If we're at the same conference, let's get some.</li>
+			<li>I like drawing math.</li>
+			<li>I like learning about all sorts of things.</li>
 		</ul>
 	</section>
 
@@ -49,10 +37,6 @@
 		text-align: left;
 		font-size: 1.4rem;
 		margin-bottom: 0.5rem;
-	}
-
-	.about-section ul {
-		padding-left: 1.2rem;
 	}
 
 	.about-section li {
